@@ -43,4 +43,27 @@ It integrates **Python automation, AI/ML utilities, cloud operations, and DevOps
 
 ---
 
-## 🚀 Getting Started  
+## 🚀 Getting Started 
+### 🔧 Installation  
+
+Clone the repository:  
+git clone https://github.com/your-username/menu-dashboard.git
+cd menu-dashboard
+
+Install dependencies:
+pip install -r requirements.txt
+
+
+Run the application:
+streamlit run app.py
+
+ Contributing
+
+Contributions, issues, and feature requests are welcome!
+Feel free to fork the repo and submit a pull request.
+
+⸻
+ Hashtags
+#Python #Streamlit #AI #MachineLearning #Docker #AWS #GitHub #DevOps #Innovation #FaceRecognition #Automation #Kubernetes #Jenkins #Ansible #Terraform #CloudComputing #Tech
+
+
